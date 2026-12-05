@@ -1,0 +1,20 @@
+{
+  "name": "ghidra_bridge",
+  "package": "ghidra-bridge",
+  "version": "1.0.0",
+  "title": "مكتبة ghidra_bridge — مكتبة ghidra_bridge للغة APL للغة APL",
+  "description": "مكتبة ghidra_bridge للغة APL. كلمات عربية للغة APL تلف حزمة ghidra_bridge.",
+  "entry": "ghidra_bridge_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ghidra-bridge"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ghidra_bridge"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ghidra_bridge"
+}
